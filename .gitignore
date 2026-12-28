@@ -50,3 +50,5 @@ nb-configuration.xml
 
 # Usuarios de prueba (contiene contrasenas)
 users.json
+# Excepcion: usuario ficticio para los tests
+!src/test/resources/users.json
