@@ -43,3 +43,10 @@ nb-configuration.xml
 /.quarkus/cli/plugins/
 # TLS Certificates
 .certs/
+
+# Claves privadas JWT
+/src/main/resources/privateKey.pem
+/src/main/resources/rsaPrivateKey.pem
+
+# Usuarios de prueba (contiene contrasenas)
+users.json

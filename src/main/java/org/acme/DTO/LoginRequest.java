@@ -1,4 +1,6 @@
 package org.acme.DTO;
 
-public record LoginRequest() {
-}
+public record LoginRequest(
+        String username,
+        String password
+) {}

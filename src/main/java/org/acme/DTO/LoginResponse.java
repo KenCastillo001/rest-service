@@ -1,4 +1,8 @@
 package org.acme.DTO;
 
-public record LoginResponse() {
-}
+import java.util.UUID;
+
+public record LoginResponse(
+        UUID code,
+        String token
+) {}
